@@ -1,0 +1,37 @@
+{
+  "name": "gizmoanalytics-mcp",
+  "version": "0.1.5",
+  "description": "Cookieless web analytics for AI coding agents. Cursor / Claude / any MCP-aware tool installs the tracker in one prompt (framework-aware: Next, Remix, SvelteKit, Nuxt, Astro, Vite, React, HTML), verifies it's tracking, then reads your traffic. OAuth onboarding, 28 tools. Hosted at https://gizmoanalytics.io/mcp.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "analytics",
+    "web-analytics",
+    "cookieless",
+    "gizmo",
+    "claude",
+    "cursor",
+    "ai-coding",
+    "install",
+    "onboarding",
+    "nextjs",
+    "remix",
+    "sveltekit",
+    "nuxt",
+    "astro"
+  ],
+  "homepage": "https://gizmoanalytics.io/mcp-analytics",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sudomichael/gizmoanalytics-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sudomichael/gizmoanalytics-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "Gizmo Analytics",
+  "files": [
+    "README.md"
+  ],
+  "mcpName": "io.github.sudomichael/gizmoanalytics"
+}
