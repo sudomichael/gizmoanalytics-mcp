@@ -30,8 +30,14 @@
   },
   "license": "MIT",
   "author": "Gizmo Analytics",
+  "bin": {
+    "gizmoanalytics-mcp": "server.js"
+  },
+  "main": "server.js",
   "files": [
-    "README.md"
+    "README.md",
+    "server.js",
+    "Dockerfile"
   ],
   "mcpName": "io.github.sudomichael/gizmoanalytics"
 }
