@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/sudomichael-gizmoanalytics-mcp-badge.png)](https://mseep.ai/app/sudomichael-gizmoanalytics-mcp)
+
 # gizmoanalytics-mcp
 
 <img src="https://gizmoanalytics.io/logo.png" alt="Gizmo Analytics" width="96" height="96" align="right" />
